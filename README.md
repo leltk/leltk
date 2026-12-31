@@ -43,8 +43,9 @@ const me = {
 
 <div align="center">
   <a href="https://github.com/leltk">
-  <img height="180em" width="390vw" src="https://github-readme-stats.vercel.app/api?username=leltk&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" width="390vw" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leltk&layout=compact&langs_count=7&theme=dark"/>
+  <img height="180em" width="390vw" alt="GitHub stats" src="https://raw.githubusercontent.com/leltk/leltk/output/stats.svg"/>
+  <img height="180em" width="390vw" alt="Top languages" src="https://raw.githubusercontent.com/leltk/leltk/output/top-langs.svg"/>
+  </a>
 </div>
 
 <div style="display: inline_block" align="center"><br>
@@ -65,4 +66,10 @@ const me = {
   ##
   
 
-  ![snake gif](https://github.com/leltk/leltk/blob/output/github-contribution-grid-snake.svg)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leltk/leltk/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leltk/leltk/output/github-contribution-grid-snake.svg" />
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/leltk/leltk/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
